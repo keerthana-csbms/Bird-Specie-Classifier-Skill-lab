@@ -1,0 +1,11 @@
+dataset/ 
+dataset200/ 
+dataset30/ 
+dataset_old/ 
+CUB_200_2011/ 
+CUB_200_2011.tgz 
+best_model.pt 
+best_model_200.pt 
+__pycache__/ 
+dataset200_orig/ 
+dataset_old/ 
